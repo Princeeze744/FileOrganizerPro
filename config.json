@@ -1,0 +1,23 @@
+{
+    "source_directories": [
+        "C:/Users/shaka/Downloads",
+        "C:/Users/shaka/Desktop"
+    ],
+    "file_categories": {
+        "Images": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".svg", ".webp", ".tiff"],
+        "Documents": [".pdf", ".docx", ".doc", ".txt", ".xlsx", ".xls", ".pptx", ".ppt", ".csv"],
+        "Audio": [".mp3", ".wav", ".flac", ".aac", ".ogg", ".m4a"],
+        "Video": [".mp4", ".mov", ".avi", ".mkv", ".wmv", ".flv", ".webm"],
+        "Archives": [".zip", ".rar", ".7z", ".tar", ".gz", ".bz2"],
+        "Programs": [".exe", ".msi", ".dmg", ".pkg", ".deb"],
+        "Code": [".py", ".js", ".html", ".css", ".java", ".cpp", ".c", ".php", ".rb", ".json", ".xml"],
+        "Design": [".psd", ".ai", ".sketch", ".fig", ".xd"],
+        "Ebooks": [".epub", ".mobi", ".azw3"]
+    },
+    "options": {
+        "create_missing_folders": true,
+        "handle_duplicates": "rename",
+        "log_level": "INFO",
+        "open_folder_after_organizing": false
+    }
+}
